@@ -14,7 +14,7 @@ export const translations = {
     },
     // Hero
     hero: {
-      badge: 'English School desde 1986',
+      badge: 'Conecte-se com o mundo',
       title: 'Aprenda Inglês com',
       highlight: 'Confiança',
       description: '40 anos de experiência em ensino de inglês com metodologia dinâmica e foco em conversação. Sua jornada para a fluência começa aqui.',
@@ -224,7 +224,7 @@ export const translations = {
     },
     // Hero
     hero: {
-      badge: 'English School since 1986',
+      badge: 'Connect with the world',
       title: 'Learn English with',
       highlight: 'Confidence',
       description: '40 years of experience teaching English with dynamic methodology and focus on conversation. Your journey to fluency starts here.',
@@ -232,7 +232,7 @@ export const translations = {
       ctaSecondary: 'Learn More',
       stats: {
         years: 'Years of Experience',
-        conversation: 'Conversation Focus',
+        conversation: 'Focus on Conversation',
         certifications: 'Certifications',
       },
     },

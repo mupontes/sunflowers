@@ -34,14 +34,7 @@ export default function Experience() {
       iconColor: 'text-sunflower-700',
       stats: t.experience.items.schools.stats,
     },
-    {
-      icon: Globe,
-      title: t.experience.items.events.title,
-      description: t.experience.items.events.description,
-      color: 'from-leaf/30 to-leaf/10',
-      iconColor: 'text-leaf',
-      stats: t.experience.items.events.stats,
-    },
+    
     {
       icon: FileText,
       title: t.experience.items.translation.title,
@@ -60,12 +53,6 @@ export default function Experience() {
     },
   ];
 
-  const stats = [
-    { number: '40', label: t.experience.stats.years },
-    { number: '1000+', label: t.experience.stats.students },
-    { number: '6+', label: t.experience.stats.certifications },
-    { number: '100%', label: t.experience.stats.dedicated },
-  ];
 
   return (
     <section
@@ -88,12 +75,6 @@ export default function Experience() {
             <Briefcase className="w-4 h-4 text-sunflower-700" />
             <span className="text-sm font-medium text-sunflower-700">{t.experience.badge}</span>
           </div>
-          <h2 className="font-serif text-4xl sm:text-5xl lg:text-6xl font-bold text-seed mb-6 leading-tight">
-            {t.experience.title} <span className="text-gradient-hero">{t.experience.highlight}</span>
-          </h2>
-          <p className="text-lg text-muted-foreground leading-relaxed">
-            {t.experience.description}
-          </p>
         </div>
 
         {/* Experience Grid */}
@@ -112,10 +93,7 @@ export default function Experience() {
                   <div className={`w-14 h-14 rounded-2xl bg-white shadow-soft flex items-center justify-center group-hover:scale-110 transition-transform duration-300`}>
                     <exp.icon className={`w-6 h-6 ${exp.iconColor}`} />
                   </div>
-                  <div className="flex items-center gap-1 text-xs font-medium text-muted-foreground bg-white/70 px-3 py-1 rounded-full">
-                    {exp.stats}
-                    <ArrowUpRight className="w-3 h-3 opacity-0 group-hover:opacity-100 transition-opacity" />
-                  </div>
+                  
                 </div>
 
                 {/* Content */}
@@ -131,27 +109,7 @@ export default function Experience() {
               </div>
             </div>
           ))}
-        </div>
-
-        {/* Stats Row */}
-        <div
-          className={`mt-16 grid grid-cols-2 lg:grid-cols-4 gap-6 transition-all duration-1000 delay-500 ${
-            isVisible ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-8'
-          }`}
-        >
-          {stats.map((stat, index) => (
-            <div
-              key={stat.label}
-              className="text-center p-6 bg-white/80 backdrop-blur-sm rounded-2xl shadow-soft border border-white/60 hover:shadow-elevated transition-all duration-300 hover:-translate-y-1"
-              style={{ transitionDelay: `${index * 100}ms` }}
-            >
-              <p className="font-serif text-4xl lg:text-5xl font-bold text-gradient-hero mb-2">
-                {stat.number}
-              </p>
-              <p className="text-sm text-muted-foreground">{stat.label}</p>
-            </div>
-          ))}
-        </div>
+        </div>        
       </div>
     </section>
   );

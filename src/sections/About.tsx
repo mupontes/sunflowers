@@ -82,21 +82,7 @@ export default function About() {
                 <div className="absolute inset-0 bg-gradient-to-t from-seed/20 via-transparent to-transparent" />
               </div>
 
-              {/* Experience Badge */}
-              <div className="absolute -bottom-6 -right-6 bg-white rounded-2xl shadow-elevated p-6 border border-white/60">
-                <div className="text-center">
-                  <p className="font-serif text-5xl font-bold text-gradient-hero">40</p>
-                  <p className="text-sm font-medium text-muted-foreground">{t.about.experience}</p>
-                </div>
-              </div>
-
-              {/* Quote Card */}
-              <div className="absolute -top-4 -left-4 bg-white/95 backdrop-blur-sm rounded-2xl shadow-elevated p-4 border border-white/60 max-w-[200px]">
-                <Quote className="w-6 h-6 text-sunflower mb-2" />
-                <p className="text-sm text-seed/80 italic">
-                  "{t.about.quote}"
-                </p>
-              </div>
+                           
 
               {/* Decorative Elements */}
               <div className="absolute top-1/2 -right-8 w-16 h-16 bg-sunflower/30 rounded-full blur-sm" />
